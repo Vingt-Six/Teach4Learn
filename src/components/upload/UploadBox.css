@@ -1,0 +1,122 @@
+.upload {
+    margin-top: 32px;
+    width: 100%;
+    max-width: 560px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    text-align: left;
+}
+
+.upload-box {
+    width: 100%;
+    cursor: pointer;
+    text-align: center;
+    background-color: var(--color-card);
+    border: 2px dashed var(--color-primary-light);
+    border-radius: var(--radius-lg);
+    padding: 36px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: var(--shadow-soft);
+    transition: all 0.2s ease-in-out;
+}
+
+.upload-box:hover,
+.upload-box:focus-visible,
+.upload-box.dragging {
+    box-shadow: var(--shadow-soft-hover);
+    border-color: var(--color-primary);
+}
+
+.upload-box-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
+.upload-box-title {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.upload-box-sub {
+    margin-top: 4px;
+    font-size: 13px;
+    color: var(--color-text-muted);
+}
+
+.upload-box-btn {
+    margin-top: 20px;
+    background-color: var(--color-primary);
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 999px;
+    transition: all 0.2s ease-in-out;
+}
+
+.upload-box:hover .upload-box-btn {
+    background-color: var(--color-primary-dark);
+}
+
+.upload-box.dragging {
+    background-color: var(--color-primary-soft);
+    transform: scale(1.01);
+}
+
+.upload-selected {
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.upload-files {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.upload-files li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    padding: 4px 4px 4px 8px;
+    color: var(--color-primary);
+}
+
+.upload-file-name {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: var(--color-text);
+}
+
+.upload-files .muted {
+    font-size: 12px;
+}
+
+.upload-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.upload-actions .input {
+    flex: 1;
+}

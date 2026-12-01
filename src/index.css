@@ -1,0 +1,65 @@
+@font-face {
+  font-family: 'Indelible';
+  src: url('./assets/fonts/DTGetaiGroteskDisplay-Black.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Palette */
+  --color-bg: #ECF0FC;
+  --color-primary: #665FAF;
+  --color-primary-dark: #514A8C;
+  --color-primary-light: #8D85D6;
+  --color-primary-soft: #DCD9F5;
+  --color-text: #241F3D;
+  --color-text-muted: #6B6683;
+  --color-card: #FFFFFF;
+  --color-border: #DADFF5;
+  --color-success: #2E9E6B;
+  --color-success-soft: #DDF3E8;
+  --color-danger: #D0475A;
+  --color-danger-soft: #FBE3E6;
+
+  /* Radius & shadow */
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --radius-sm: 10px;
+  --shadow-soft: 0 10px 30px rgba(102, 95, 175, 0.12);
+  --shadow-soft-hover: 0 16px 40px rgba(102, 95, 175, 0.2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Indelible', sans-serif;
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+a {
+  color: inherit;
+}

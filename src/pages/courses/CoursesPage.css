@@ -1,0 +1,27 @@
+.courses-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    font-size: 14px;
+}
+
+.courses-toolbar a {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.courses-upload {
+    display: flex;
+    justify-content: center;
+}
+
+.courses-upload .upload {
+    margin-top: 0;
+}
+
+.recent-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 18px;
+}

@@ -1,0 +1,251 @@
+.course-header {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.course-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.course-title h1 {
+    font-size: 30px;
+    line-height: 1.2;
+}
+
+.course-title-form {
+    max-width: 520px;
+}
+
+.course-title-form .input {
+    font-size: 22px;
+}
+
+.course-files {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+}
+
+.course-file {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+    color: var(--color-primary-dark);
+    padding: 5px 12px;
+    border-radius: 999px;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(280px, 1fr);
+    gap: 20px;
+    align-items: start;
+}
+
+.type-grid {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+}
+
+.type-card {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px;
+    border-radius: var(--radius-md);
+    border: 1.5px solid var(--color-border);
+    background-color: var(--color-card);
+    transition: all 0.2s ease-in-out;
+}
+
+.type-card:hover {
+    border-color: var(--color-primary-light);
+}
+
+.type-card.active {
+    border-color: var(--color-primary);
+    background-color: var(--color-primary-soft);
+}
+
+.type-card-label {
+    font-size: 15px;
+    color: var(--color-text);
+}
+
+.type-card-desc {
+    font-size: 12px;
+    line-height: 1.4;
+    color: var(--color-text-muted);
+}
+
+.exam-options {
+    margin-top: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 24px 32px;
+}
+
+.exam-options .field:first-child {
+    flex: 1;
+    min-width: 200px;
+}
+
+.range {
+    width: 100%;
+    accent-color: var(--color-primary);
+}
+
+.toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    cursor: pointer;
+    padding-bottom: 6px;
+}
+
+.toggle input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.toggle-track {
+    width: 40px;
+    height: 22px;
+    border-radius: 999px;
+    background-color: var(--color-border);
+    position: relative;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.toggle-track::after {
+    content: '';
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: white;
+    transition: transform 0.2s ease-in-out;
+}
+
+.toggle input:checked + .toggle-track {
+    background-color: var(--color-primary);
+}
+
+.toggle input:checked + .toggle-track::after {
+    transform: translateX(18px);
+}
+
+.toggle input:focus-visible + .toggle-track {
+    outline: 2px solid var(--color-primary-light);
+    outline-offset: 2px;
+}
+
+.course-generate {
+    margin-top: 28px;
+    width: 100%;
+}
+
+.flashcards-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: box-shadow 0.2s ease-in-out;
+}
+
+.flashcards-panel .panel-title {
+    margin-bottom: -10px;
+}
+
+.flashcards-panel.highlight {
+    border-color: var(--color-primary);
+    box-shadow: var(--shadow-soft-hover);
+}
+
+.flashcards-panel-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-sm);
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.flashcards-panel-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.exam-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.exam-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 14px 18px;
+}
+
+.exam-row-main {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.exam-row-title {
+    font-size: 15px;
+}
+
+.exam-row-meta {
+    font-size: 12px;
+    color: var(--color-text-muted);
+}
+
+.score-pill {
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+.score-pill.good {
+    background-color: var(--color-success-soft);
+    color: var(--color-success);
+}
+
+.score-pill.bad {
+    background-color: var(--color-danger-soft);
+    color: var(--color-danger);
+}
+
+@media (max-width: 960px) {
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+}
