@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="Fast4Learn — transforme ton cours en examen blanc">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7A72C9"/>
+      <stop offset="0.55" stop-color="#665FAF"/>
+      <stop offset="1" stop-color="#4B4485"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#241F3D" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="400" rx="28" fill="url(#bg)"/>
+
+  <!-- formes décoratives -->
+  <circle cx="1210" cy="-20" r="170" fill="#FFFFFF" opacity="0.06"/>
+  <circle cx="60" cy="430" r="140" fill="#FFFFFF" opacity="0.05"/>
+
+  <!-- logo + texte -->
+  <g transform="translate(88 118)">
+    <rect width="64" height="64" rx="16" fill="#FFFFFF"/>
+    <text x="32" y="46" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#665FAF">4</text>
+    <text x="84" y="47" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">Fast4Learn</text>
+  </g>
+  <text x="88" y="250" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#FFFFFF">Transforme ton cours</text>
+  <text x="88" y="304" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#FFFFFF">en examen blanc.</text>
+  <text x="88" y="348" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#DCD9F5">QCM, examens blancs et flashcards générés par l'IA</text>
+
+  <!-- carte flashcard (arrière) -->
+  <g transform="translate(950 60) rotate(9)" filter="url(#shadow)">
+    <rect width="280" height="190" rx="22" fill="#8D85D6"/>
+  </g>
+
+  <!-- carte question (avant) -->
+  <g transform="translate(830 130) rotate(-5)" filter="url(#shadow)">
+    <rect width="330" height="220" rx="22" fill="#FFFFFF"/>
+    <rect x="24" y="22" width="64" height="24" rx="12" fill="#DCD9F5"/>
+    <text x="56" y="39" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#514A8C">QCM</text>
+    <text x="24" y="78" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#241F3D">Où se déroule la photosynthèse ?</text>
+    <rect x="24" y="96" width="282" height="34" rx="10" fill="#ECF0FC"/>
+    <text x="40" y="118" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#6B6683">A · La mitochondrie</text>
+    <rect x="24" y="138" width="282" height="34" rx="10" fill="#DCD9F5" stroke="#665FAF" stroke-width="2"/>
+    <text x="40" y="160" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#514A8C">B · Le chloroplaste  ✓</text>
+    <rect x="24" y="186" width="200" height="8" rx="4" fill="#DCD9F5"/>
+    <rect x="24" y="186" width="134" height="8" rx="4" fill="#665FAF"/>
+  </g>
+</svg>
