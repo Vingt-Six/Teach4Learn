@@ -156,9 +156,3 @@ fast4learn/
 │   └── tests/              # tests d'intégration
 └── docs/                   # bannière et captures du README
 ```
-
----
-
-<p align="center">
-  <sub>Fait avec 💜 par Marouane · propulsé par <a href="https://www.anthropic.com/claude">Claude</a></sub>
-</p>
