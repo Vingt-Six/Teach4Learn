@@ -60,3 +60,75 @@
     font-size: 15px;
     flex-shrink: 0;
 }
+
+/* ---------- Menu utilisateur ---------- */
+
+.user-menu {
+    position: relative;
+}
+
+button.topbar-avatar {
+    transition: box-shadow 0.2s ease-in-out;
+}
+
+button.topbar-avatar:hover,
+button.topbar-avatar[aria-expanded="true"] {
+    box-shadow: 0 0 0 4px var(--color-primary-soft);
+}
+
+.user-menu-panel {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    z-index: 50;
+    min-width: 240px;
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-soft-hover);
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+.user-menu-header {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 8px 10px 12px;
+    margin-bottom: 4px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.user-menu-name {
+    font-size: 15px;
+}
+
+.user-menu-email {
+    font-size: 12px;
+    color: var(--color-text-muted);
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.user-menu-panel a,
+.user-menu-panel button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    text-decoration: none;
+    text-align: left;
+    color: var(--color-text);
+    transition: all 0.15s ease-in-out;
+}
+
+.user-menu-panel a:hover,
+.user-menu-panel button:hover,
+.user-menu-panel a:focus-visible,
+.user-menu-panel button:focus-visible {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary-dark);
+}

@@ -47,7 +47,18 @@ const links = [
     },
 ]
 
-function Sidebar({ active }) {
+const adminLink = {
+    label: 'Admin',
+    section: 'admin',
+    href: '#/admin',
+    icon: (
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6Z" />
+        </svg>
+    ),
+}
+
+function Sidebar({ active, isAdmin }) {
     return (
         <aside className='sidebar'>
             <a href="#/" className='sidebar-logo'>
@@ -55,7 +66,7 @@ function Sidebar({ active }) {
                 <h1>Fast4Learn</h1>
             </a>
             <nav className='sidebar-links'>
-                {links.map((link) => (
+                {(isAdmin ? [...links, adminLink] : links).map((link) => (
                     <a href={link.href} key={link.label} className={link.section === active ? 'active' : ''}>
                         {link.icon}
                         <span>{link.label}</span>

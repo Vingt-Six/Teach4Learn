@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import Anthropic from '@anthropic-ai/sdk'
-import mammoth from 'mammoth'
+import { extractDocxText } from './docx.js'
 import { UPLOADS_DIR } from './db.js'
 
 const client = new Anthropic()
@@ -41,7 +41,7 @@ async function courseBlocks(course) {
             })
         } else {
             const text = ext === '.docx'
-                ? (await mammoth.extractRawText({ path: filePath })).value
+                ? await extractDocxText(fs.readFileSync(filePath))
                 : fs.readFileSync(filePath, 'utf8')
             if (!text.trim()) continue
             blocks.push({

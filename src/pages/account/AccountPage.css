@@ -1,0 +1,74 @@
+.account-page {
+    max-width: 760px;
+    width: 100%;
+}
+
+.account-section {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.account-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.account-form .input[readonly] {
+    color: var(--color-text-muted);
+}
+
+.account-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.account-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.account-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    padding: 5px 12px 5px 10px;
+    border-radius: 999px;
+    background-color: var(--color-bg);
+    color: var(--color-text-muted);
+}
+
+.account-status.on {
+    background-color: var(--color-success-soft);
+    color: var(--color-success);
+}
+
+.account-danger .panel-title {
+    color: var(--color-danger);
+}
+
+.account-danger-btn {
+    background-color: var(--color-danger-soft);
+    color: var(--color-danger);
+}
+
+.account-danger-btn:not(:disabled):hover {
+    background-color: var(--color-danger);
+    color: white;
+}
+
+.account-reauth {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.account-reauth .error-banner {
+    align-self: stretch;
+}
